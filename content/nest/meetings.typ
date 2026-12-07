@@ -369,7 +369,7 @@
 ]
 
 #session(
-  <4-11-28>,
+  <26-11-4>,
   title: [Menon/Venkatesh on mathematical folklore],
   reading: (<menonMathematicalFolklore2026>,),
   authors: (<menon-govind>, <venkatesh-akshay>),
@@ -377,4 +377,11 @@
 )[
 ]
 
+#session(
+  <26-12-16>,
+  title: [Hartnett on Lean],
+  reading: (<hartnettLeanBeginning2026>,),
+  authors: (<hartnett-kevin>,),
+  updated: datetime(year: 2026, month: 12, day: 16),
+)[]
 

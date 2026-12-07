@@ -55,3 +55,4 @@
 #person(<tao-terence>, title: [Terence Tao])[]
 #person(<menon-govind>, title: [Govind Menon])[]
 #person(<venkatesh-akshay>, title: [Akshay Venkatesh])[]
+#person(<hartnett-kevin>, title: [Kevin Hartnett])[]
