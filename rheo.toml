@@ -10,5 +10,5 @@ css_stylesheet = "./style.css"
 js_scripts = "./index.js"
 
 [packages.rookery]
-repo = "https://github.com/freecomputinglab/rookery"
-branch = "dev"
+repo = "https://tangled.org/fcl.ohrg.org/rookery"
+branch = "main"

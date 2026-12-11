@@ -1,5 +1,5 @@
 #import "template.typ": book, citation, essay, meeting, person, template
-#import "@rookery/core:0.1.1": idea, window
+#import "@rookery/core:0.2.0": idea, window
 
 #person(<handelman-matthew>, title: [Matthew Handelman])[]
 

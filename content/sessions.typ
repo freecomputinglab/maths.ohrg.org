@@ -1,5 +1,5 @@
 #import "nest/template.typ": template
-#import "@rookery/core:0.1.1": window
+#import "@rookery/core:0.2.0": window
 
 #set document(title: [Sessions])
 #show: template.with(current-page: "sessions")
