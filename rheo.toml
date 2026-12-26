@@ -12,3 +12,4 @@ js_scripts = "./index.js"
 [packages.rookery]
 repo = "https://tangled.org/fcl.ohrg.org/rookery"
 branch = "main"
+subdir = "packages"
