@@ -1,6 +1,6 @@
-#import "@rookery/core:0.2.0": idea, rookery
-#import "@rookery/search:0.2.0": search-modal
-#import "@rookery/bibtex:0.2.0": bibtex
+#import "@rookery/core:0.2.2": idea, rookery
+#import "@rookery/search:0.2.3": search-modal
+#import "@rookery/bibtex:0.2.2": bibtex
 #import "@rheo/justify:0.1.2": template as justify-template
 #import "@rheo/feeds:0.1.0": feeds-modal, item, mail-icon
 

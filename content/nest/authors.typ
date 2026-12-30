@@ -1,5 +1,5 @@
 #import "template.typ": person, template
-#import "@rookery/core:0.2.0": idea
+#import "@rookery/core:0.2.2": idea
 
 #set document(title: [Authors])
 #show: template.with(current-page: "nest:authors")
